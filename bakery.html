@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bikaner Bakery</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f4;
+      color: #4d2c2c;
+    }
+
+    header {
+      background-color: #ffcad4;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #d6336c;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #4d2c2c;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #d6336c;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587') no-repeat center center/cover;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding-left: 4rem;
+      color: #fff;
+      text-shadow: 1px 1px 5px #000;
+    }
+
+    .hero-content {
+      max-width: 500px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero button {
+      background-color: #ff80ab;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .hero button:hover {
+      background-color: #ec407a;
+    }
+
+    .social-icons {
+      margin-top: 1.5rem;
+    }
+
+    .social-icons a {
+      color: #fff;
+      margin-right: 1rem;
+      font-size: 1.2rem;
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: #ffe4e9;
+      padding: 1.5rem 2rem;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #4d2c2c;
+    }
+
+    footer strong {
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding: 2rem;
+        justify-content: center;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍰 Bikaner Bakery</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Menu</a>
+      <a href="#">Products</a>
+      <a href="#">Reviews</a>
+      <a href="#">Contact</a>
+      <a href="#">More</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>EVERYDAY IS CAKE DAY</h2>
+      <p>Celebrate every moment with sweetness. Delicious cakes and smiles served daily.</p>
+      <button onclick="orderNow()">Get Now</button>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>📍 Address:</strong>
+    Bikaner Bakery, Ruthiyai, Dist. Guna, MP<br>
+    <strong>📞 Phone:</strong>
+    7000618836
+  </footer>
+
+  <script>
+    function orderNow() {
+      alert("Redirecting to the order page...");
+    }
+  </script>
+</body>
+</html>
